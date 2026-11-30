@@ -10,7 +10,6 @@ permissions:
 strict: true
 engine:
   id: copilot
-  copilot-sdk: true
 network:
   allowed:
     - github.blog
